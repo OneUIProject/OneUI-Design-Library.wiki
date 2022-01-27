@@ -1,3 +1,7 @@
+<p align="center">
+<img loading="lazy" src="images/wikiheader.png"/>
+</p>
+
 # Documentation
 
 :warning: Wiki currently in development
