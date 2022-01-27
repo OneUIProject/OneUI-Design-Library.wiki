@@ -1,3 +1,3 @@
-Home
+Documentation
 
-:warning: Wiki in development
+:warning: Wiki is in development
