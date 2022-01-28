@@ -37,7 +37,7 @@ To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
 - ..[[RecyclerView]]
 - [[SwipeRefreshLayout]]
 - [[ViewPager]]
-- ..[[ViewPager2]]
+- [[ViewPager2]]
 - [[SwitchBar]]
 - ..[[TabLayout]]
 
@@ -48,8 +48,8 @@ To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
 - [[SeekBar]]
 - [[RelatedCard]]
 - [[Round-Layouts]]
-- ..[[OptionButton]]
-- ..[[OptionGroup]]
+- [[OptionButton]]
+- [[OptionGroup]]
 
 ## Popups
 - [[AlertDialog]]
@@ -115,7 +115,6 @@ Replace the parent ```Theme.Material``` theme in ```Platform.V21.AppCompat``` an
 This will style android.* views but also enable:
   - OneUI EdgeEffect style
   - PopupWindow clipToOutline (**already set in library**)
-  - DecorView (Bottom rounded corners for every activity)
   - OneUI EditText Action mode
 
 # Changelog
