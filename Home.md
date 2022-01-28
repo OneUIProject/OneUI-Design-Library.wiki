@@ -1,22 +1,16 @@
+:warning: Wiki currently in development
+
 <p align="center">
 <img loading="lazy" src="images/wikiheader.png"/>
 </p>
 
 # Documentation
 
-:warning: Wiki currently in development
+Welcome to the OneUI Design Library documentation. In this wiki page, you will find all the infos regarding the library and how to use all its components. Do not mind to contact us in case you need any clarification, we will update the documentation if needed.
 
-- Button
-- CardView
-- CheckBox
-- EditText
-- ProgressBar
-- RadioButton
-- SeekBar
-- Spinner
-- Switch
+Samsung's OneUI apps are created by using an heavily modified version of Google's Jetpack and Material Components libraries, internally named "sesl-appcompat" (Sesl stands for Samsung Experience Software Library; iirc). Those modifications include a different styling of the UI, hover/S Pen support, new features and much more. The intent of this library is to make those Samsung UX elements available to everyone for study, modding or whatever feels right for you. Any form of contribution, suggestions, bug report or feature request will be welcome.
 
-In general, most of the views are styled automatically when you apply the theme in AndroidManifest.xml, the usage of the custom views in the library however is needed to achieve the best results. If you're building apps specifically for Samsung devices, also check [this](#For-Samsung-devices) out.
+In general, most of the views are styled automatically when you apply the theme in AndroidManifest.xml, the usage of the custom views in the library however is needed to achieve the best results. If you're building apps specifically for Samsung devices, also check [this](#Samsung-framework-flags) out.
 
 ## Themes
 ### OneUI 4
@@ -28,40 +22,55 @@ In general, most of the views are styled automatically when you apply the theme 
 - Splash: ```android:theme="@style/OneUI3SplashTheme"```
 - About: ```android:theme="@style/OneUI3AboutTheme"```
 
-## Layouts
-- [[AboutPage]]
-- ..[[DrawerLayout]]
-- [[Preferences]]
-- [[SplashView]]
-- ..[[SwitchBarLayout]]
-- ..[[ToolbarLayout]]
+To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
 
-## Views/Widgets
-- [[Button]]
+## Layouts
+- ..[[ToolbarLayout]]
+- ..[[DrawerLayout]]
+- ..[[SwitchBarLayout]]
+- [[SplashView]]
+- [[AboutPage]]
+- [[Preferences]]
+
+## Views
 - [[NestedScrollView]]
-- [[PopupMenu]]
-- [[ProgressBar]]
 - ..[[RecyclerView]]
-- [[RelatedCard]]
-- [[Round-Layouts]]
-- [[SeekBar]]
-- [[Snackbar]]
-- [[Spinner]]
 - [[SwipeRefreshLayout]]
-- [[Switch]]
-- [[SwitchBar]]
-- ..[[TabLayout]]
-- ..[[TipPopup]]
-- [[Tooltip]]
 - [[ViewPager]]
 - ..[[ViewPager2]]
+- [[SwitchBar]]
+- ..[[TabLayout]]
 
-## Dialogs
+## Widgets
+- [[Button]]
+- [[Switch]]
+- [[ProgressBar]]
+- [[SeekBar]]
+- [[RelatedCard]]
+- [[Round-Layouts]]
+- ..[[OptionButton]]
+- ..[[OptionGroup]]
+
+## Popups
 - [[AlertDialog]]
-- ..[[ColorPickerDialog]]
 - [[ProgressDialog]]
+- ..[[ColorPickerDialog]]
+- [[PopupMenu]]
+- [[Snackbar]]
+- [[Spinner]]
+- [[Tooltip]]
+- ..[[TipPopup]]
+
+## Others
+- ..[[OnSingleClickListener]]
+- [[ThemeUtil]]
+- [[Icons]]
+- [[AppIcon]]
 
 </br>
+
+For further customization or if you need something which isn't implemented in the custom views yet (I can't think of all possible uses), you can always access the views inside it with ```findViewById(int id)``` and change them directly. For the Ids please refer to the source code.
+
 </br>
 
 # Issues
@@ -79,28 +88,35 @@ to your strings.xml. But don't forget to remove it afterwards for your release. 
 
 </br>
 
-# For Samsung devices
+# Samsung framework flags
+Even if the library is complete, there are still some UI elements that are enforced in system frameworks. If your app is intended for Samsung devices, we suggest you to enable them manually:
 
-In order to enable even more UI elements on Samsung devices, two flags can be used:
-- In AndroidManifest.xml, add the following flags inside the "application" tag:
+1. AndroidManifest.xml flag (apply it under the application tag):
 ```xml
-<application
-    ...>
-        <!-- enable Samsung UI elements -->
-        <meta-data android:name="SamsungBasicInteraction" android:value="SEP10"/>
-        <!-- disable icon squircle container -->
-        <meta-data android:name="com.samsung.android.icon_container.has_icon_container" android:value="true"/>
-        <!-- Samsung adaptive-icon (?) -->
-        <meta-data android:name="com.samsung.android.icon_container.feature_appicon" android:value="ADAPTIVEICON_SHADOW"/>
-        ...
+<application>
+    <meta-data android:name="SamsungBasicInteraction" android:value="SEP10"/>
+    ...
 </application>
 ```
-- This one requires decompiling your app manually with [apktool](https://github.com/iBotPeaches/Apktool); replace manually the parent in ```Platform.V21.AppCompat``` and ```Platform.V25.AppCompat``` themes in the following files:
+This will style:
+  - Dialogs (Gravity.BOTTOM, **already set in library**)
+  - android.widget.Switch (OneUI styled)
+  - android.view.View (Vertical padding in Scrollbar)
+  - DecorView (Bottom rounded corners for every activity)
+
+2. DeviceDefault theme:
+To enable this you need to manually decompile your app with [apktool](https://github.com/iBotPeaches/Apktool); in the following files:
 ```
 res/values/styles.xml
 res/values-v25/styles.xml
 ```
-...with ```Theme.DeviceDefault.NoActionBar```.
+Replace the parent ```Theme.Material``` theme in ```Platform.V21.AppCompat``` and ```Platform.V25.AppCompat``` with ```Theme.DeviceDefault```.
+
+This will style android.* views but also enable:
+  - OneUI EdgeEffect style
+  - PopupWindow clipToOutline (**already set in library**)
+  - DecorView (Bottom rounded corners for every activity)
+  - OneUI EditText Action mode
 
 # Changelog
 
