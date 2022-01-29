@@ -54,15 +54,15 @@ To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
 ## Popups
 - [[AlertDialog]]
 - [[ProgressDialog]]
-- ..[[ColorPickerDialog]]
+- [[ColorPickerDialog]]
 - [[PopupMenu]]
 - [[Snackbar]]
 - [[Spinner]]
 - [[Tooltip]]
-- ..[[TipPopup]]
+- [[TipPopup]]
 
 ## Others
-- ..[[OnSingleClickListener]]
+- [[OnSingleClickListener]]
 - [[ThemeUtil]]
 - [[Icons]]
 - [[AppIcon]]

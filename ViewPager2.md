@@ -1,6 +1,6 @@
 _de.dlyt.yanndroid.oneui.view.ViewPager2_
 
-Samsung's ViewPager2 working with [[TabLayout]].
+Samsung's ViewPager2.
 
 ```xml
 <de.dlyt.yanndroid.oneui.view.ViewPager2
