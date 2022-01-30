@@ -17,8 +17,7 @@ public ClassicColorPickerDialog(Context context, OnColorSetListener listener, in
 
 ```listener```: listener for when color is set  
 ```currentColor```: choose the default color  
-```recentColors```: string array for starting recent colors  
-*remember recentColors are automatically handled by colorpicker later, this param is just for when you initialize the picker from 0*
+```recentColors```: string array for starting recent colors
 
 ## Methods
 Returns the current ColorPicker widget instance.
@@ -54,15 +53,14 @@ public DetailedColorPickerDialog(Context context, OnColorSetListener listener, i
 ```listener```: listener for when color is set  
 ```currentColor```: choose the default color  
 ```recentColors```: string array for starting recent colors  
-```initOpacity```: initializes color transparency seekbar, needed by ```setTransparencyControlEnabled`()``` to work  
-*remember recentColors are automatically handled by colorpicker later, this param is just for when you initialize the picker from 0*
+```initOpacity```: initializes color transparency seekbar, needed by ```setTransparencyControlEnabled`()``` to work
 
 ## Methods
 Returns the current ColorPicker widget instance.
 ```java
 public SeslColorPicker getColorPicker()
 ```
-Disables colors swatch.
+Disables color swatch and editable values.
 ```java
 public void setOnlySpectrumMode()
 ```

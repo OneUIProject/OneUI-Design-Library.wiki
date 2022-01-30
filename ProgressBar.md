@@ -1,3 +1,5 @@
+_de.dlyt.yanndroid.oneui.widget.ProgressBar_
+
 Samsung's ProgressBars.
 
 The ProgressBar has six styles which you can use, depending on your needs.

@@ -1,4 +1,4 @@
-:warning: Wiki currently in development
+:warning: The screenshots in this wiki aren't up-to-date and will be updated soon.
 
 <p align="center">
 <img loading="lazy" src="images/wikiheader.png"/>
@@ -25,21 +25,21 @@ In general, most of the views are styled automatically when you apply the theme 
 To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
 
 ## Layouts
-- ..[[ToolbarLayout]]
-- ..[[DrawerLayout]]
-- ..[[SwitchBarLayout]]
+- [[ToolbarLayout]]
+- [[DrawerLayout]]
+- [[SwitchBarLayout]]
 - [[SplashView]]
 - [[AboutPage]]
 - [[Preferences]]
 
 ## Views
 - [[NestedScrollView]]
-- ..[[RecyclerView]]
+- [[RecyclerView]]
 - [[SwipeRefreshLayout]]
 - [[ViewPager]]
 - [[ViewPager2]]
 - [[SwitchBar]]
-- ..[[TabLayout]]
+- [[TabLayout]]
 
 ## Widgets
 - [[Button]]
