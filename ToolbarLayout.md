@@ -2,7 +2,7 @@ _de.dlyt.yanndroid.oneui.layout.ToolbarLayout_
 
 "Ready-to-go" Samsung's AppBar.
 
-<img align="left" src="images/toolbarlayout.gif" width="150"/>
+<img align="left" src="images/toolbarlayout.jpg" width="150"/>
 
 ```xml
 <de.dlyt.yanndroid.oneui.layout.ToolbarLayout
@@ -85,7 +85,10 @@ public Menu getToolbarMenu()
 public void setOnToolbarMenuItemClickListener(OnMenuItemClickListener listener)
 ```
 ## SelectMode
-Changes the layout of the Toolbar to the one you can see in any Samsung app, when you long click a list item. This will show a "All" checkbox, a "x selected" counter as the title and a bottom menu (see [screenshot](../images/toolbarlayout_selectmode.png)). In the Menu resource file for the bottom menu use ```app:showAsAction="always"``` to show the item as an Action instead of in the "more" menu.
+<img align="left" src="images/toolbarlayout_selectmode.png" width="150"/>
+
+Changes the layout of the Toolbar to the one you can see in any Samsung app, when you long click a list item. This will show a "All" checkbox, a "x selected" counter as the title and a bottom menu. In the Menu resource file for the bottom menu use ```app:showAsAction="always"``` to show the item as an Action instead of in the "more" menu.
+
 ```java
 public void showSelectMode()
 public void dismissSelectMode()
@@ -98,8 +101,14 @@ public void setSelectModeBottomMenu(Menu menu, OnMenuItemClickListener listener)
 public void setSelectModeBottomMenu(@MenuRes int menuRes, OnMenuItemClickListener listener)
 public Menu getSelectModeBottomMenu()
 ```
+
+<br clear="left"/>
+
 ## SearchMode
-Changes the layout of the Toolbar to a Search layout, with a text field and a voice input icon (see [screenshot](../images/toolbarlayout_searchmode.png)).
+<img align="left" src="images/toolbarlayout_searchmode.png" width="150"/>
+
+Changes the layout of the Toolbar to a Search layout, with a text field and a voice input icon and hides the content of the **footer**.
+
 ```java
 public void showSearchMode()
 public void dismissSearchMode()
@@ -114,7 +123,7 @@ activityResultLauncher = registerForActivityResult(new ActivityResultContracts.S
 //setSearchModeListener - onVoiceInputClick
 activityResultLauncher.launch(intent);
  ```
-And also add this in your manifest for api 30+:
+Also add this in your manifest for api 30+:
 ```xml
 <queries>
     <intent>
@@ -122,3 +131,5 @@ And also add this in your manifest for api 30+:
     </intent>
 </queries>
 ```
+
+<br clear="left"/>

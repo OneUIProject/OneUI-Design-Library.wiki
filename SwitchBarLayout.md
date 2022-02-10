@@ -2,7 +2,7 @@ _de.dlyt.yanndroid.oneui.layout.SwitchBarLayout_
 
 This is an extended [[ToolbarLayout]] with [[SwitchBar]]. Useful for creating inner preferences layouts in pair with SwitchPreferenceScreen.
 
-<img align="left" src="images/switchbarlayout.png" width="150"/>
+<img align="left" src="images/switchbarlayout.jpg" width="150"/>
 
 ```xml
 <de.dlyt.yanndroid.oneui.layout.SwitchBarLayout

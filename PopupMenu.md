@@ -49,3 +49,7 @@ public void show(int xoff, int yoff) //with offset
 public void dismiss()
 public boolean isShowing()
 ```
+Enable blur background (only Android 12+)
+```java
+public void setBlurEffectEnabled(boolean enabled)
+```

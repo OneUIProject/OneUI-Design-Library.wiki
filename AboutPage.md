@@ -2,7 +2,7 @@ _de.dlyt.yanndroid.oneui.layout.AboutPage_
 
 A layout that looks like and has the same functions as the About Screen in any Samsung app. Like the [[SplashView]], the activity you're gonna use has a different style than the rest of the application, so you need to add this ```android:theme="@style/OneUIAboutTheme"``` to your About Activity in AndroidManifest.
 
-<img align="left" src="images/aboutpage.gif" width="150"/>
+<img align="left" src="images/aboutpage.jpg" width="150"/>
 
 ```xml
 <de.dlyt.yanndroid.oneui.layout.AboutPage

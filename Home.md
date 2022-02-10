@@ -12,6 +12,8 @@ Samsung's OneUI apps are created by using an heavily modified version of Google'
 
 In general, most of the views are styled automatically when you apply the theme in AndroidManifest.xml, the usage of the custom views in the library however is needed to achieve the best results. If you're building apps specifically for Samsung devices, also check [this](#Samsung-framework-flags) out.
 
+<img align="left" src="images/home-oui4.jpg" width="150"/> <img align="left" src="images/home-oui3.jpg" width="150"/>
+
 ## Themes
 ### OneUI 4
 - Main: ```android:theme="@style/OneUITheme"```
@@ -23,6 +25,8 @@ In general, most of the views are styled automatically when you apply the theme 
 - About: ```android:theme="@style/OneUI3AboutTheme"```
 
 To change the theme color (statically and/or dynamically) see [[ThemeUtil]].
+
+<br clear="left"/>
 
 ## Layouts
 - [[ToolbarLayout]]

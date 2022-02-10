@@ -2,7 +2,7 @@ _de.dlyt.yanndroid.oneui.layout.DrawerLayout_
 
 "Ready-to-go" DrawerLayout extending [[ToolbarLayout]].
 
-<img align="left" src="images/drawerlayout.gif" width="150"/>
+<img align="left" src="images/drawerlayout-1.jpg" width="150"/> <img align="left" src="images/drawerlayout-2.jpg" width="150"/>
 
 ```xml
 <de.dlyt.yanndroid.oneui.layout.DrawerLayout
