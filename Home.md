@@ -124,6 +124,28 @@ This will style android.* views but also enable:
 # Changelog
 
 <details>
+<summary>2.3.0</summary>
+
+- Major updates to the following classes:
+  - CoordinatorLayout/AppBar/CollapsingToolbar
+  - Preferences
+  - RecyclerView
+  - TabLayout
+  - ViewPager
+- Updated Seekbar & Progressbar
+- Added IndexScrollView
+- Added TipPopup
+- Added ViewPager2
+- Added OneUI 4 Dialogs
+- Reworked ToolbarLayout & friends
+- Reworked ColorPickerDialogs
+- Reworked folders hierarchy (check the wiki)
+- Fixed OUI4 Progress animation
+- Minor fixes
+
+</details>
+
+<details>
 <summary>2.2.1</summary>
 
 - OneUI4++ (views, colors, fonts, themes)
