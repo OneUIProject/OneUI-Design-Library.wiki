@@ -1,4 +1,4 @@
-:warning: The screenshots in this wiki aren't up-to-date and will be updated soon.
+:warning: This library is deprecated
 
 <p align="center">
 <img loading="lazy" src="images/wikiheader.png"/>
