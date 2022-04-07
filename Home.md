@@ -81,7 +81,7 @@ For further customization or if you need something which isn't implemented in th
 
 ## Proguard
 
-If you encounter problems with Proguard (missing classes), see this [Issue](https://github.com/Yanndroid/OneUI-Design-Library/issues/53) by [AlirezaIvaz](https://github.com/AlirezaIvaz).
+If you encounter problems with Proguard (missing classes), see this [Issue](https://github.com/OneUIProject/OneUI-Design-Library/issues/53) by [AlirezaIvaz](https://github.com/AlirezaIvaz).
 
 ## Preview render problem
 Some custom views might not render in the preview, because this library is using a font (```sec-roboto-light```), which Android Studio (and other IDEs probably too) don't know. To temporarily bypass this problem you can simply add 
@@ -122,6 +122,16 @@ This will style android.* views but also enable:
   - OneUI EditText Action mode
 
 # Changelog
+
+<details>
+<summary>2.4.0</summary>
+
+- time, date, number pickers
+- theme dynamic drawables (oui3/4)
+- icons++
+- improvements & bug/crash
+
+</details>
 
 <details>
 <summary>2.3.0</summary>
