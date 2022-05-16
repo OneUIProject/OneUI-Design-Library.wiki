@@ -1,4 +1,4 @@
-:warning: This library is deprecated
+<h4 align="center">:warning: This library is deprecated and will no longer be updated. Check the new <a href="https://github.com/OneUIProject/sesl">Samsung Experience Support Library</a>. :warning:</h4>
 
 <p align="center">
 <img loading="lazy" src="images/wikiheader.png"/>
